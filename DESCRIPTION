@@ -1,0 +1,14 @@
+Package: CalibrationComparison
+Title: Calibration Method Comparison Shiny App
+Version: 0.1.0
+Depends: R (>= 4.1.0)
+Imports:
+    shiny,
+    dplyr,
+    ggplot2,
+    patchwork,
+    signal,
+    sn,
+    maveLLR
+Remotes:
+    YOUR_GITHUB_USERNAME/maveLLR
